@@ -1,5 +1,7 @@
 Welcome to the Frostpunk wiki!
 
+Год от Рождества Христова 1866
+
 
 ** Три Фракции**
  
